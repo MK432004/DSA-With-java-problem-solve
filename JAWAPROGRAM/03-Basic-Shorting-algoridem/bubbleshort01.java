@@ -1,5 +1,5 @@
 import java.util.*;;
-public class bubbleshort {
+public class bubbleshort01 {
 
     public static void bublleshort (int arr[]){
         for(int i=0; i<arr.length-1;i++){
